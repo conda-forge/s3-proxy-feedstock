@@ -1,6 +1,6 @@
 context:
   name: s3-proxy
-  version: "5.4.0"
+  version: "5.4.1"
 
 package:
   name: ${{ name|lower }}
@@ -9,7 +9,7 @@ package:
 source:
   - target_directory: src
     url: https://github.com/oxyno-zeta/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: d14f18273e0e8768fe8bae895118b0659bff64d2a51f6a876e0b6417d62c3759
+    sha256: 7238e29c754324fbe3ba6603428d3928abe0ce560528d523f676b3110c0ebead
   - url: https://raw.githubusercontent.com/jmespath/go-jmespath/refs/heads/master/LICENSE
     sha256: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
     file_name: LICENSE-go-jmespath
